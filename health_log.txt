@@ -1,0 +1,3947 @@
+CPU Usage: 57.2%
+Memory Usage: 87.1%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 95.1%
+Memory Usage: 86.1%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 88.7%
+Memory Usage: 87.3%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 58.5%
+Memory Usage: 84.3%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 79.8%
+Memory Usage: 86.4%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 91.2%
+Memory Usage: 86.8%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 55.2%
+Memory Usage: 88.6%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+CPU Usage: 75.6%
+Memory Usage: 87.3%
+Disk Usage: 54.5%
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:33:58 ---
+CPU Usage: 98.5%
+Memory Usage: 88.3%
+Disk Usage: 54.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:36:51 ---
+CPU Usage: 54.3%
+Memory Usage: 84.7%
+Disk Usage: 54.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:38:58 ---
+CPU Usage: 78.7%
+Memory Usage: 86.4%
+Disk Usage: 54.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:43:58 ---
+CPU Usage: 68.5%
+Memory Usage: 88.2%
+Disk Usage: 54.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:49:00 ---
+CPU Usage: 97.3%
+Memory Usage: 88.7%
+Disk Usage: 54.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:53:58 ---
+CPU Usage: 58.6%
+Memory Usage: 84.2%
+Disk Usage: 54.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 22:58:59 ---
+CPU Usage: 88.0%
+Memory Usage: 87.1%
+Disk Usage: 54.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 23:03:58 ---
+CPU Usage: 76.2%
+Memory Usage: 84.3%
+Disk Usage: 54.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 23:08:58 ---
+CPU Usage: 79.4%
+Memory Usage: 85.6%
+Disk Usage: 54.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 23:13:58 ---
+CPU Usage: 81.6%
+Memory Usage: 82.8%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 23:18:58 ---
+CPU Usage: 66.1%
+Memory Usage: 80.0%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-23 23:23:58 ---
+CPU Usage: 54.4%
+Memory Usage: 78.4%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:07:36 ---
+CPU Usage: 100.0%
+Memory Usage: 87.7%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:08:58 ---
+CPU Usage: 54.8%
+Memory Usage: 89.3%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:13:58 ---
+CPU Usage: 89.0%
+Memory Usage: 92.9%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:18:58 ---
+CPU Usage: 48.9%
+Memory Usage: 85.8%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:23:58 ---
+CPU Usage: 58.3%
+Memory Usage: 84.5%
+Disk Usage: 54.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:28:59 ---
+CPU Usage: 75.9%
+Memory Usage: 88.6%
+Disk Usage: 54.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:33:58 ---
+CPU Usage: 56.0%
+Memory Usage: 82.0%
+Disk Usage: 56.3%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:38:58 ---
+CPU Usage: 65.0%
+Memory Usage: 85.1%
+Disk Usage: 56.3%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:43:58 ---
+CPU Usage: 76.0%
+Memory Usage: 82.7%
+Disk Usage: 56.3%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:48:59 ---
+CPU Usage: 96.4%
+Memory Usage: 91.0%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 68, Name: chrome.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:53:59 ---
+CPU Usage: 77.8%
+Memory Usage: 81.8%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 104, Name: svchost.exe, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 00:58:58 ---
+CPU Usage: 88.7%
+Memory Usage: 87.7%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:03:58 ---
+CPU Usage: 80.7%
+Memory Usage: 87.8%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:08:59 ---
+CPU Usage: 82.5%
+Memory Usage: 85.4%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:13:59 ---
+CPU Usage: 98.1%
+Memory Usage: 85.7%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:18:28 ---
+CPU Usage: 53.3%
+Memory Usage: 86.5%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:18:58 ---
+CPU Usage: 80.8%
+Memory Usage: 86.5%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:23:32 ---
+CPU Usage: 63.9%
+Memory Usage: 84.2%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:23:58 ---
+CPU Usage: 60.8%
+Memory Usage: 83.4%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:28:59 ---
+CPU Usage: 93.3%
+Memory Usage: 88.9%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:33:58 ---
+CPU Usage: 81.2%
+Memory Usage: 81.7%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:37:21 ---
+CPU Usage: 83.6%
+Memory Usage: 79.9%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:38:30 ---
+CPU Usage: 79.3%
+Memory Usage: 85.6%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:38:58 ---
+CPU Usage: 81.0%
+Memory Usage: 86.1%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:43:30 ---
+CPU Usage: 66.7%
+Memory Usage: 84.3%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:43:58 ---
+CPU Usage: 57.6%
+Memory Usage: 84.7%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:48:30 ---
+CPU Usage: 77.7%
+Memory Usage: 83.3%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:50:03 ---
+CPU Usage: 99.0%
+Memory Usage: 88.4%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:53:30 ---
+CPU Usage: 57.8%
+Memory Usage: 85.5%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:53:58 ---
+CPU Usage: 59.2%
+Memory Usage: 86.0%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:58:30 ---
+CPU Usage: 54.3%
+Memory Usage: 86.3%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 01:58:58 ---
+CPU Usage: 67.4%
+Memory Usage: 87.5%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:03:30 ---
+CPU Usage: 78.8%
+Memory Usage: 86.9%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:03:58 ---
+CPU Usage: 78.4%
+Memory Usage: 86.6%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:08:30 ---
+CPU Usage: 98.8%
+Memory Usage: 87.9%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:08:58 ---
+CPU Usage: 85.7%
+Memory Usage: 88.3%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:13:31 ---
+CPU Usage: 98.9%
+Memory Usage: 88.0%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:13:58 ---
+CPU Usage: 86.2%
+Memory Usage: 92.4%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:18:30 ---
+CPU Usage: 79.7%
+Memory Usage: 86.0%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:18:58 ---
+CPU Usage: 76.6%
+Memory Usage: 87.4%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:23:30 ---
+CPU Usage: 68.6%
+Memory Usage: 86.3%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:23:58 ---
+CPU Usage: 82.8%
+Memory Usage: 86.9%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:28:31 ---
+CPU Usage: 100.0%
+Memory Usage: 85.5%
+Disk Usage: 56.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:28:59 ---
+CPU Usage: 72.9%
+Memory Usage: 84.1%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:33:30 ---
+CPU Usage: 69.4%
+Memory Usage: 87.9%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:33:58 ---
+CPU Usage: 81.6%
+Memory Usage: 88.5%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:38:31 ---
+CPU Usage: 84.2%
+Memory Usage: 88.2%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:38:58 ---
+CPU Usage: 77.9%
+Memory Usage: 87.7%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:43:30 ---
+CPU Usage: 78.9%
+Memory Usage: 86.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 68, Name: python.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:43:58 ---
+CPU Usage: 80.9%
+Memory Usage: 86.7%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:48:30 ---
+CPU Usage: 52.3%
+Memory Usage: 82.7%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:48:58 ---
+CPU Usage: 57.3%
+Memory Usage: 85.2%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:53:30 ---
+CPU Usage: 55.8%
+Memory Usage: 83.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:53:58 ---
+CPU Usage: 53.9%
+Memory Usage: 83.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:58:30 ---
+CPU Usage: 48.7%
+Memory Usage: 83.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 02:58:58 ---
+CPU Usage: 52.1%
+Memory Usage: 83.4%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 03:03:30 ---
+CPU Usage: 55.3%
+Memory Usage: 84.5%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 03:33:58 ---
+CPU Usage: 3.1%
+Memory Usage: 92.2%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 06:34:05 ---
+CPU Usage: 59.6%
+Memory Usage: 92.9%
+Disk Usage: 58.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:12:56 ---
+CPU Usage: 100.0%
+Memory Usage: 94.1%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:12:56 ---
+CPU Usage: 100.0%
+Memory Usage: 94.1%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:13:31 ---
+CPU Usage: 93.1%
+Memory Usage: 84.3%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:13:58 ---
+CPU Usage: 82.6%
+Memory Usage: 88.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:18:30 ---
+CPU Usage: 58.5%
+Memory Usage: 92.1%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:18:58 ---
+CPU Usage: 74.2%
+Memory Usage: 90.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:23:31 ---
+CPU Usage: 82.3%
+Memory Usage: 86.6%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:23:58 ---
+CPU Usage: 61.9%
+Memory Usage: 87.4%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:28:31 ---
+CPU Usage: 98.5%
+Memory Usage: 85.7%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:28:58 ---
+CPU Usage: 79.7%
+Memory Usage: 85.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:33:31 ---
+CPU Usage: 94.0%
+Memory Usage: 88.4%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:33:58 ---
+CPU Usage: 57.2%
+Memory Usage: 87.2%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:38:30 ---
+CPU Usage: 57.4%
+Memory Usage: 81.4%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 13:38:58 ---
+CPU Usage: 54.9%
+Memory Usage: 80.2%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:06:33 ---
+CPU Usage: 96.0%
+Memory Usage: 93.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:06:33 ---
+CPU Usage: 95.2%
+Memory Usage: 93.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:08:30 ---
+CPU Usage: 75.5%
+Memory Usage: 93.9%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:08:58 ---
+CPU Usage: 58.8%
+Memory Usage: 94.5%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:13:31 ---
+CPU Usage: 94.3%
+Memory Usage: 90.5%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:14:01 ---
+CPU Usage: 70.3%
+Memory Usage: 92.2%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:18:30 ---
+CPU Usage: 60.4%
+Memory Usage: 87.8%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:18:58 ---
+CPU Usage: 73.6%
+Memory Usage: 88.9%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:23:30 ---
+CPU Usage: 55.8%
+Memory Usage: 87.3%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:23:58 ---
+CPU Usage: 57.1%
+Memory Usage: 86.5%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:28:30 ---
+CPU Usage: 83.7%
+Memory Usage: 86.9%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:28:58 ---
+CPU Usage: 79.9%
+Memory Usage: 87.6%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:33:30 ---
+CPU Usage: 70.0%
+Memory Usage: 86.2%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:33:58 ---
+CPU Usage: 81.7%
+Memory Usage: 85.8%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:38:30 ---
+CPU Usage: 79.7%
+Memory Usage: 90.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:38:58 ---
+CPU Usage: 84.8%
+Memory Usage: 90.1%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:43:30 ---
+CPU Usage: 77.9%
+Memory Usage: 88.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:43:58 ---
+CPU Usage: 80.3%
+Memory Usage: 88.3%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:48:30 ---
+CPU Usage: 56.9%
+Memory Usage: 86.1%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:49:00 ---
+CPU Usage: 100.0%
+Memory Usage: 90.0%
+Disk Usage: 56.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:53:30 ---
+CPU Usage: 76.9%
+Memory Usage: 81.1%
+Disk Usage: 56.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:53:58 ---
+CPU Usage: 79.7%
+Memory Usage: 81.9%
+Disk Usage: 56.8%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:58:30 ---
+CPU Usage: 54.5%
+Memory Usage: 91.2%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 14:58:58 ---
+CPU Usage: 72.7%
+Memory Usage: 92.6%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:03:30 ---
+CPU Usage: 58.0%
+Memory Usage: 90.2%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:03:58 ---
+CPU Usage: 69.5%
+Memory Usage: 90.8%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:08:30 ---
+CPU Usage: 66.4%
+Memory Usage: 89.4%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:08:58 ---
+CPU Usage: 60.0%
+Memory Usage: 88.6%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:13:31 ---
+CPU Usage: 96.0%
+Memory Usage: 85.7%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:13:58 ---
+CPU Usage: 78.8%
+Memory Usage: 87.8%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:18:30 ---
+CPU Usage: 54.1%
+Memory Usage: 86.8%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:18:58 ---
+CPU Usage: 62.3%
+Memory Usage: 87.9%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:23:30 ---
+CPU Usage: 96.6%
+Memory Usage: 86.8%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:23:58 ---
+CPU Usage: 67.2%
+Memory Usage: 85.7%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:28:30 ---
+CPU Usage: 67.3%
+Memory Usage: 92.4%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:28:58 ---
+CPU Usage: 65.2%
+Memory Usage: 91.9%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:33:30 ---
+CPU Usage: 61.9%
+Memory Usage: 87.8%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:33:58 ---
+CPU Usage: 50.0%
+Memory Usage: 89.3%
+Disk Usage: 56.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:38:30 ---
+CPU Usage: 65.0%
+Memory Usage: 88.7%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:38:58 ---
+CPU Usage: 79.0%
+Memory Usage: 89.5%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:43:30 ---
+CPU Usage: 62.4%
+Memory Usage: 87.1%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:43:58 ---
+CPU Usage: 80.1%
+Memory Usage: 87.8%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:48:30 ---
+CPU Usage: 63.3%
+Memory Usage: 88.7%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:49:05 ---
+CPU Usage: 98.9%
+Memory Usage: 94.5%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:53:30 ---
+CPU Usage: 63.2%
+Memory Usage: 85.7%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:53:58 ---
+CPU Usage: 75.3%
+Memory Usage: 88.2%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:58:30 ---
+CPU Usage: 60.2%
+Memory Usage: 86.8%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 15:58:58 ---
+CPU Usage: 60.2%
+Memory Usage: 87.3%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:03:30 ---
+CPU Usage: 80.4%
+Memory Usage: 86.9%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:03:58 ---
+CPU Usage: 82.4%
+Memory Usage: 87.0%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:08:30 ---
+CPU Usage: 71.8%
+Memory Usage: 85.6%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:08:58 ---
+CPU Usage: 57.6%
+Memory Usage: 86.9%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:33:30 ---
+CPU Usage: 61.1%
+Memory Usage: 88.9%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:33:58 ---
+CPU Usage: 67.8%
+Memory Usage: 89.4%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:38:30 ---
+CPU Usage: 75.3%
+Memory Usage: 85.0%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:38:58 ---
+CPU Usage: 57.5%
+Memory Usage: 85.5%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:43:30 ---
+CPU Usage: 97.4%
+Memory Usage: 86.0%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:43:58 ---
+CPU Usage: 88.5%
+Memory Usage: 85.7%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:48:30 ---
+CPU Usage: 83.8%
+Memory Usage: 86.4%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:48:58 ---
+CPU Usage: 87.7%
+Memory Usage: 86.7%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:53:30 ---
+CPU Usage: 51.9%
+Memory Usage: 85.3%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:53:58 ---
+CPU Usage: 77.6%
+Memory Usage: 86.0%
+Disk Usage: 57.0%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:58:30 ---
+CPU Usage: 56.9%
+Memory Usage: 87.5%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 16:58:58 ---
+CPU Usage: 82.7%
+Memory Usage: 88.3%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:03:30 ---
+CPU Usage: 52.7%
+Memory Usage: 82.9%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:03:58 ---
+CPU Usage: 60.8%
+Memory Usage: 84.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:08:30 ---
+CPU Usage: 66.3%
+Memory Usage: 79.0%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:08:58 ---
+CPU Usage: 99.5%
+Memory Usage: 86.4%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:13:30 ---
+CPU Usage: 92.0%
+Memory Usage: 87.1%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:13:58 ---
+CPU Usage: 79.8%
+Memory Usage: 89.8%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:18:32 ---
+CPU Usage: 100.0%
+Memory Usage: 84.6%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:18:58 ---
+CPU Usage: 55.6%
+Memory Usage: 85.9%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:23:30 ---
+CPU Usage: 61.1%
+Memory Usage: 86.1%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:23:59 ---
+CPU Usage: 78.2%
+Memory Usage: 88.5%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:28:30 ---
+CPU Usage: 49.2%
+Memory Usage: 83.7%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:28:58 ---
+CPU Usage: 56.4%
+Memory Usage: 80.8%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:33:30 ---
+CPU Usage: 77.6%
+Memory Usage: 84.5%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:33:58 ---
+CPU Usage: 86.0%
+Memory Usage: 87.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:38:30 ---
+CPU Usage: 80.1%
+Memory Usage: 93.3%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:39:07 ---
+CPU Usage: 79.3%
+Memory Usage: 90.9%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:43:31 ---
+CPU Usage: 76.1%
+Memory Usage: 87.1%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:43:58 ---
+CPU Usage: 57.5%
+Memory Usage: 86.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:48:31 ---
+CPU Usage: 79.1%
+Memory Usage: 84.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:48:58 ---
+CPU Usage: 48.9%
+Memory Usage: 82.9%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:53:30 ---
+CPU Usage: 79.1%
+Memory Usage: 83.6%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 17:53:58 ---
+CPU Usage: 74.4%
+Memory Usage: 84.7%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:43:30 ---
+CPU Usage: 61.8%
+Memory Usage: 88.9%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:43:59 ---
+CPU Usage: 70.9%
+Memory Usage: 91.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:48:31 ---
+CPU Usage: 95.5%
+Memory Usage: 89.5%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:48:59 ---
+CPU Usage: 93.2%
+Memory Usage: 92.8%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:53:30 ---
+CPU Usage: 83.9%
+Memory Usage: 90.2%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:53:58 ---
+CPU Usage: 100.0%
+Memory Usage: 86.6%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:58:30 ---
+CPU Usage: 79.9%
+Memory Usage: 86.0%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 19:58:58 ---
+CPU Usage: 96.2%
+Memory Usage: 88.4%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:03:30 ---
+CPU Usage: 78.1%
+Memory Usage: 90.6%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:03:58 ---
+CPU Usage: 78.8%
+Memory Usage: 91.3%
+Disk Usage: 57.1%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:08:32 ---
+CPU Usage: 91.4%
+Memory Usage: 89.8%
+Disk Usage: 57.3%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:08:58 ---
+CPU Usage: 66.2%
+Memory Usage: 90.2%
+Disk Usage: 57.3%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:13:31 ---
+CPU Usage: 94.5%
+Memory Usage: 89.5%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:13:58 ---
+CPU Usage: 98.5%
+Memory Usage: 90.9%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:18:30 ---
+CPU Usage: 60.5%
+Memory Usage: 86.8%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:18:58 ---
+CPU Usage: 63.2%
+Memory Usage: 86.9%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:23:30 ---
+CPU Usage: 65.3%
+Memory Usage: 87.0%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:23:58 ---
+CPU Usage: 81.3%
+Memory Usage: 86.9%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:28:31 ---
+CPU Usage: 74.4%
+Memory Usage: 84.6%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:28:58 ---
+CPU Usage: 61.4%
+Memory Usage: 86.2%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:33:31 ---
+CPU Usage: 99.2%
+Memory Usage: 85.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:33:58 ---
+CPU Usage: 94.3%
+Memory Usage: 85.8%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:38:30 ---
+CPU Usage: 76.5%
+Memory Usage: 88.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:38:58 ---
+CPU Usage: 78.8%
+Memory Usage: 88.9%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:43:30 ---
+CPU Usage: 82.3%
+Memory Usage: 89.8%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 96, Name: python.exe, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:43:58 ---
+CPU Usage: 83.1%
+Memory Usage: 89.9%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:48:30 ---
+CPU Usage: 58.6%
+Memory Usage: 86.0%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:49:07 ---
+CPU Usage: 96.1%
+Memory Usage: 93.6%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:53:30 ---
+CPU Usage: 56.9%
+Memory Usage: 87.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:53:58 ---
+CPU Usage: 79.0%
+Memory Usage: 88.1%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:58:30 ---
+CPU Usage: 66.8%
+Memory Usage: 88.1%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 20:58:58 ---
+CPU Usage: 71.4%
+Memory Usage: 87.5%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:03:30 ---
+CPU Usage: 55.0%
+Memory Usage: 82.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:03:58 ---
+CPU Usage: 48.7%
+Memory Usage: 82.4%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:08:31 ---
+CPU Usage: 81.2%
+Memory Usage: 88.4%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:08:59 ---
+CPU Usage: 96.2%
+Memory Usage: 90.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:13:31 ---
+CPU Usage: 92.1%
+Memory Usage: 87.3%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:13:59 ---
+CPU Usage: 93.2%
+Memory Usage: 89.0%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:18:31 ---
+CPU Usage: 80.5%
+Memory Usage: 88.1%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:18:58 ---
+CPU Usage: 58.5%
+Memory Usage: 87.8%
+Disk Usage: 57.4%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:23:30 ---
+CPU Usage: 56.3%
+Memory Usage: 84.4%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:23:58 ---
+CPU Usage: 82.1%
+Memory Usage: 85.2%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:28:31 ---
+CPU Usage: 61.1%
+Memory Usage: 87.1%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:29:00 ---
+CPU Usage: 87.0%
+Memory Usage: 89.6%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:33:30 ---
+CPU Usage: 73.7%
+Memory Usage: 86.3%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:33:58 ---
+CPU Usage: 75.6%
+Memory Usage: 87.1%
+Disk Usage: 57.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:38:30 ---
+CPU Usage: 78.1%
+Memory Usage: 83.9%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:38:58 ---
+CPU Usage: 76.4%
+Memory Usage: 85.9%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:43:37 ---
+CPU Usage: 100.0%
+Memory Usage: 91.7%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:44:16 ---
+CPU Usage: 87.1%
+Memory Usage: 92.9%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:48:30 ---
+CPU Usage: 75.1%
+Memory Usage: 86.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:48:59 ---
+CPU Usage: 73.5%
+Memory Usage: 87.6%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:53:31 ---
+CPU Usage: 89.3%
+Memory Usage: 88.1%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:53:58 ---
+CPU Usage: 80.2%
+Memory Usage: 90.5%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:58:31 ---
+CPU Usage: 91.1%
+Memory Usage: 88.9%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 21:58:58 ---
+CPU Usage: 88.6%
+Memory Usage: 90.0%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:03:31 ---
+CPU Usage: 78.3%
+Memory Usage: 89.0%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:03:58 ---
+CPU Usage: 84.4%
+Memory Usage: 90.1%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:08:30 ---
+CPU Usage: 65.5%
+Memory Usage: 88.2%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:08:58 ---
+CPU Usage: 62.4%
+Memory Usage: 88.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:13:31 ---
+CPU Usage: 85.6%
+Memory Usage: 89.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:13:58 ---
+CPU Usage: 66.7%
+Memory Usage: 89.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:18:31 ---
+CPU Usage: 79.3%
+Memory Usage: 88.7%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:18:58 ---
+CPU Usage: 52.1%
+Memory Usage: 91.7%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:23:36 ---
+CPU Usage: 100.0%
+Memory Usage: 89.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:23:59 ---
+CPU Usage: 100.0%
+Memory Usage: 88.4%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:28:31 ---
+CPU Usage: 97.4%
+Memory Usage: 88.8%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:28:59 ---
+CPU Usage: 82.0%
+Memory Usage: 89.5%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:33:30 ---
+CPU Usage: 73.5%
+Memory Usage: 87.7%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:33:58 ---
+CPU Usage: 88.6%
+Memory Usage: 87.6%
+Disk Usage: 57.6%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:38:30 ---
+CPU Usage: 84.3%
+Memory Usage: 84.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:38:58 ---
+CPU Usage: 59.5%
+Memory Usage: 85.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:43:31 ---
+CPU Usage: 86.9%
+Memory Usage: 86.4%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:43:58 ---
+CPU Usage: 77.6%
+Memory Usage: 86.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:48:30 ---
+CPU Usage: 53.5%
+Memory Usage: 88.2%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:48:58 ---
+CPU Usage: 55.1%
+Memory Usage: 90.2%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:53:30 ---
+CPU Usage: 82.7%
+Memory Usage: 86.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:53:58 ---
+CPU Usage: 68.4%
+Memory Usage: 87.2%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:58:30 ---
+CPU Usage: 80.8%
+Memory Usage: 88.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 22:58:58 ---
+CPU Usage: 78.3%
+Memory Usage: 88.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:03:30 ---
+CPU Usage: 52.8%
+Memory Usage: 86.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:03:58 ---
+CPU Usage: 60.4%
+Memory Usage: 85.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:08:30 ---
+CPU Usage: 50.4%
+Memory Usage: 90.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:08:58 ---
+CPU Usage: 69.0%
+Memory Usage: 90.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:13:31 ---
+CPU Usage: 91.6%
+Memory Usage: 88.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:13:59 ---
+CPU Usage: 100.0%
+Memory Usage: 88.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:18:30 ---
+CPU Usage: 73.3%
+Memory Usage: 87.8%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:18:58 ---
+CPU Usage: 55.8%
+Memory Usage: 88.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:23:30 ---
+CPU Usage: 75.7%
+Memory Usage: 80.8%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:23:58 ---
+CPU Usage: 66.2%
+Memory Usage: 83.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:37:48 ---
+CPU Usage: 100.0%
+Memory Usage: 92.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:37:48 ---
+CPU Usage: 100.0%
+Memory Usage: 92.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:38:32 ---
+CPU Usage: 75.5%
+Memory Usage: 88.9%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:38:58 ---
+CPU Usage: 90.3%
+Memory Usage: 91.9%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:43:32 ---
+CPU Usage: 71.7%
+Memory Usage: 86.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:43:59 ---
+CPU Usage: 93.2%
+Memory Usage: 88.7%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:48:33 ---
+CPU Usage: 81.4%
+Memory Usage: 87.7%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:48:58 ---
+CPU Usage: 81.0%
+Memory Usage: 86.8%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:53:33 ---
+CPU Usage: 85.3%
+Memory Usage: 88.7%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:53:58 ---
+CPU Usage: 82.1%
+Memory Usage: 89.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:58:30 ---
+CPU Usage: 99.0%
+Memory Usage: 87.2%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-24 23:58:58 ---
+CPU Usage: 58.0%
+Memory Usage: 85.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:03:30 ---
+CPU Usage: 61.4%
+Memory Usage: 85.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:03:59 ---
+CPU Usage: 98.5%
+Memory Usage: 86.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:08:30 ---
+CPU Usage: 66.8%
+Memory Usage: 85.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:08:58 ---
+CPU Usage: 79.2%
+Memory Usage: 86.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:13:30 ---
+CPU Usage: 91.4%
+Memory Usage: 85.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:13:58 ---
+CPU Usage: 55.3%
+Memory Usage: 85.3%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:18:30 ---
+CPU Usage: 72.8%
+Memory Usage: 86.8%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:18:59 ---
+CPU Usage: 92.2%
+Memory Usage: 88.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:23:30 ---
+CPU Usage: 96.8%
+Memory Usage: 86.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:23:58 ---
+CPU Usage: 83.6%
+Memory Usage: 87.9%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:28:30 ---
+CPU Usage: 69.1%
+Memory Usage: 88.4%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:28:58 ---
+CPU Usage: 79.9%
+Memory Usage: 88.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:33:31 ---
+CPU Usage: 99.2%
+Memory Usage: 89.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:33:58 ---
+CPU Usage: 81.6%
+Memory Usage: 89.7%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 96, Name: conhost.exe, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:38:30 ---
+CPU Usage: 74.6%
+Memory Usage: 84.4%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:38:58 ---
+CPU Usage: 64.7%
+Memory Usage: 86.4%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:43:30 ---
+CPU Usage: 82.6%
+Memory Usage: 85.0%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:43:58 ---
+CPU Usage: 96.3%
+Memory Usage: 86.8%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:48:32 ---
+CPU Usage: 82.0%
+Memory Usage: 84.7%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:48:58 ---
+CPU Usage: 82.3%
+Memory Usage: 85.6%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:53:30 ---
+CPU Usage: 52.9%
+Memory Usage: 83.2%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:53:58 ---
+CPU Usage: 54.0%
+Memory Usage: 85.3%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:59:57 ---
+CPU Usage: 97.8%
+Memory Usage: 91.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 00:59:57 ---
+CPU Usage: 97.8%
+Memory Usage: 91.1%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:03:31 ---
+CPU Usage: 99.6%
+Memory Usage: 91.5%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:03:59 ---
+CPU Usage: 96.3%
+Memory Usage: 92.4%
+Disk Usage: 57.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:08:31 ---
+CPU Usage: 68.4%
+Memory Usage: 90.8%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:08:58 ---
+CPU Usage: 59.3%
+Memory Usage: 93.2%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:13:31 ---
+CPU Usage: 76.3%
+Memory Usage: 90.9%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:13:59 ---
+CPU Usage: 100.0%
+Memory Usage: 91.3%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:18:31 ---
+CPU Usage: 98.5%
+Memory Usage: 89.9%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:18:59 ---
+CPU Usage: 60.4%
+Memory Usage: 90.8%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:23:30 ---
+CPU Usage: 75.8%
+Memory Usage: 85.8%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:23:58 ---
+CPU Usage: 78.3%
+Memory Usage: 87.0%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:28:32 ---
+CPU Usage: 81.3%
+Memory Usage: 92.0%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:28:58 ---
+CPU Usage: 76.6%
+Memory Usage: 92.7%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:33:30 ---
+CPU Usage: 93.8%
+Memory Usage: 89.4%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:33:58 ---
+CPU Usage: 77.5%
+Memory Usage: 91.3%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:38:30 ---
+CPU Usage: 81.9%
+Memory Usage: 91.3%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:38:58 ---
+CPU Usage: 84.1%
+Memory Usage: 92.2%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:43:30 ---
+CPU Usage: 78.3%
+Memory Usage: 89.4%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:43:59 ---
+CPU Usage: 79.0%
+Memory Usage: 88.9%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:48:30 ---
+CPU Usage: 70.1%
+Memory Usage: 89.5%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:48:58 ---
+CPU Usage: 62.0%
+Memory Usage: 92.6%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:53:31 ---
+CPU Usage: 89.3%
+Memory Usage: 87.4%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:54:00 ---
+CPU Usage: 79.2%
+Memory Usage: 90.2%
+Disk Usage: 59.9%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:58:30 ---
+CPU Usage: 71.7%
+Memory Usage: 88.5%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 96, Name: smartscreen.exe, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 01:58:58 ---
+CPU Usage: 55.8%
+Memory Usage: 89.9%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 96, Name: smartscreen.exe, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:03:30 ---
+CPU Usage: 81.1%
+Memory Usage: 91.0%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:03:58 ---
+CPU Usage: 79.1%
+Memory Usage: 91.5%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:08:30 ---
+CPU Usage: 59.5%
+Memory Usage: 86.9%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:08:59 ---
+CPU Usage: 87.2%
+Memory Usage: 85.8%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:13:31 ---
+CPU Usage: 91.8%
+Memory Usage: 87.5%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:13:58 ---
+CPU Usage: 79.7%
+Memory Usage: 88.3%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:18:30 ---
+CPU Usage: 60.2%
+Memory Usage: 85.5%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:18:58 ---
+CPU Usage: 84.7%
+Memory Usage: 89.1%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:23:30 ---
+CPU Usage: 83.7%
+Memory Usage: 86.8%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:23:58 ---
+CPU Usage: 79.8%
+Memory Usage: 87.0%
+Disk Usage: 58.7%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:28:31 ---
+CPU Usage: 83.0%
+Memory Usage: 84.3%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:28:58 ---
+CPU Usage: 87.9%
+Memory Usage: 85.7%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:33:30 ---
+CPU Usage: 77.1%
+Memory Usage: 85.4%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:34:00 ---
+CPU Usage: 85.0%
+Memory Usage: 89.9%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:38:31 ---
+CPU Usage: 68.4%
+Memory Usage: 85.8%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:39:01 ---
+CPU Usage: 93.5%
+Memory Usage: 87.7%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:43:30 ---
+CPU Usage: 55.2%
+Memory Usage: 89.9%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:43:58 ---
+CPU Usage: 71.7%
+Memory Usage: 89.2%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:48:30 ---
+CPU Usage: 82.1%
+Memory Usage: 89.2%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:48:58 ---
+CPU Usage: 81.3%
+Memory Usage: 89.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:53:30 ---
+CPU Usage: 48.9%
+Memory Usage: 89.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:54:03 ---
+CPU Usage: 98.1%
+Memory Usage: 93.6%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:58:30 ---
+CPU Usage: 80.7%
+Memory Usage: 85.5%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 02:58:58 ---
+CPU Usage: 80.6%
+Memory Usage: 87.8%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:03:30 ---
+CPU Usage: 78.7%
+Memory Usage: 88.1%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:03:58 ---
+CPU Usage: 82.9%
+Memory Usage: 86.9%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:08:30 ---
+CPU Usage: 81.3%
+Memory Usage: 85.5%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:08:58 ---
+CPU Usage: 95.4%
+Memory Usage: 86.4%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:13:31 ---
+CPU Usage: 85.1%
+Memory Usage: 92.1%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:14:01 ---
+CPU Usage: 97.4%
+Memory Usage: 89.3%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:18:30 ---
+CPU Usage: 58.4%
+Memory Usage: 90.8%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
+
+--- Log Entry at 2025-09-25 03:18:58 ---
+CPU Usage: 77.2%
+Memory Usage: 90.9%
+Disk Usage: 56.5%
+Top 5 processes by CPU usage:
+PID: 0, Name: System Idle Process, CPU: 0.0%
+PID: 4, Name: System, CPU: 0.0%
+PID: 8, Name: lsass.exe, CPU: 0.0%
+PID: 92, Name: , CPU: 0.0%
+PID: 136, Name: Registry, CPU: 0.0%
